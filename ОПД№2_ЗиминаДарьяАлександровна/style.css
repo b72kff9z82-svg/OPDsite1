@@ -1,0 +1,161 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+.header {
+    background: #670000;
+    width: 100%;
+    position: sticky;
+    top: 0;
+    transition: background 0.4s;
+}
+.header-menu {
+    display: flex;
+    justify-content: center;
+    place-items: center;
+    padding: 30px 20px;
+    flex-wrap: wrap;
+}
+.header-nav {
+    flex: 1;
+    text-align: center;
+}
+.header-list {
+    display: inline-flex;
+    gap: 100px;
+    list-style: none;
+    font-weight: bold;
+    margin: 0;
+    padding: 0;
+}
+.logo {
+    width: 50px;
+    height: 50px;
+    font-size: 3em;
+    color: white;
+    font-weight: bold;
+    font-family: academy engraved let;
+    border: 1px solid;
+    padding: 5px;
+    box-sizing: border-box;
+    display: grid;
+    place-items: center;
+}
+.header-r {
+    width: 50px;
+    text-align: center;
+}
+a {
+    text-decoration: none;
+}
+a:link, a:visited{
+    color: white;
+}
+a:active {
+    border-bottom: 1px solid;
+}
+a:hover {
+    border-bottom: 2px solid;
+    transition: 0.4s;
+}
+.theme {
+    background: none;
+    border: none;
+    font-size: 1.5em;
+    color: white;
+    cursor: pointer;
+}
+body {
+    font-family: ;
+    background-color: #fffbf5;
+    color: #4400000;
+    transition: all 0.4s;
+}
+h1, h2, h3 {
+    margin: 15px 20px;
+    padding: 5px 10px;
+}
+.container {
+    max-width: 1200px;
+    margin: 0 20px;
+    padding: 10px 25px;
+}
+p {
+    margin: 10px 10px;
+    padding: 5px 10px;
+}
+.contacts {
+    display: flex;
+    gap: 10px;
+    flex-direction: column;
+    margin: 20px 10px;
+    max-width: 400px;
+}
+.contacts input, .contacts textarea {
+    border: 2px solid;
+    border-color: #670000;
+    border-radius: 4px;
+}
+.contacts button {
+    background-color: #670000;
+    color: white;
+    border: none;
+    border-radius: 4px;
+    height: 20px;
+    cursor: pointer;
+    transition: background 0.4s;
+}
+.contacts button:hover {
+    transform: scale(1.01);
+}
+.lists {
+    margin: 20px 0 30px 30px;
+}
+.buttonWord, .buttonExcel, .buttonPP {
+    text-align: center;
+    margin: 10px 15px;
+    padding: 10px 10px;
+    border-radius: 4px;
+    text-decoration: none;
+    background-color: #670000;
+    color: white;
+    font-weight: bold;
+    transition: background 0.4s;
+}
+.img {
+    height: 20px;
+    align-items: center;
+    justify-content: center;
+}
+.footer {
+    background-color: #670000;
+    color: white;
+    margin-top: 50px;
+    padding: 15px 0;
+    position: absolute;
+    left: 0;
+    bottom: 0;
+    width: 100%;
+    transition: background 0.4s;
+}
+/* темная тема */
+body.dark-theme {
+    background-color: #343434;
+    color: #A9A9A9;
+}
+body.dark-theme .header {
+    background-color: #1a1a1a;
+}
+body.dark-theme .footer {
+    background-color: #1a1a1a;
+}
+body.dark-theme .buttonWord, body.dark-theme .buttonExcel, body.dark-theme .buttonPP, body.dark-theme #btn-index {
+    background-color: #1a1a1a;
+    color: #A9A9A9;
+}
+body.dark-theme input, body.dark-theme textarea {
+    background-color: #808080;
+    border-color: #1a1a1a;
+    color: #A9A9A9;
+}
